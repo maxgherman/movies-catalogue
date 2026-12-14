@@ -1,0 +1,17 @@
+name: Setup Frontend
+description: Set up Node.js with npm dependency caching and install frontend dependencies
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version-file: starter/frontend/.nvmrc
+        cache: npm
+        cache-dependency-path: starter/frontend/package-lock.json
+
+    - name: Install dependencies
+      shell: bash
+      working-directory: starter/frontend
+      run: npm ci
