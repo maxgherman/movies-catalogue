@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Node / Frontend
+node_modules/
+starter/frontend/build/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# OS / Editor
+.DS_Store
